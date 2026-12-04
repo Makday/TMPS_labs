@@ -1,5 +1,7 @@
 package io.github.Makday.job;
 
+import io.github.Makday.job.states.JobState;
+import io.github.Makday.job.states.QueuedState;
 import io.github.Makday.observer.Subject;
 import io.github.Makday.settings.ConversionSettings;
 

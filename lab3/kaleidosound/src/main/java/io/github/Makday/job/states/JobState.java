@@ -1,4 +1,4 @@
-package io.github.Makday.job;
+package io.github.Makday.job.states;
 
 /** Each transition returns the next state; forbidden ones throw. */
 public interface JobState {
